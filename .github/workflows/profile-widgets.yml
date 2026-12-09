@@ -19,11 +19,14 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Refresh Vercel snapshots
+      - name: Refresh Vercel snapshots and featured projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
         run: python3 .github/scripts/refresh-profile-widgets.py
       - name: Save changed widgets
         run: |
-          git add -- Assets/widgets
+          git add -- README.md Assets/widgets
           if git diff --cached --quiet; then
             exit 0
           fi

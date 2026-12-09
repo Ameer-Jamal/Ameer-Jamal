@@ -9,51 +9,14 @@
   </picture>
 </p>
 
-<!-- PROFESSIONAL POSITION -->
-<div align="center">
+<p align="center">
   <img
     width="100%"
     src="./Assets/professional-position.webp"
     alt="Senior Full-Stack Engineer at Octave | ETQ"
   />
-
-  <br/>
-
-  <sub>
-    This profile features personal projects and open-source software developed independently of my professional work.
-  </sub>
-</div>
-
-<br/>
-
-<!-- SIGNED-IN AND SIGNED-OUT SAFE NAVIGATION -->
-<p align="center">
-  <a href="#featured-systems"><img
-      width="128"
-      src="./Assets/badges/featured-work.svg"
-      alt="Featured work"
-    /></a>
-  <a href="#engineering-surface-area"><img
-      width="128"
-      src="./Assets/badges/engineering-range.svg"
-      alt="Engineering range"
-    /></a>
 </p>
 
-<p align="center">
-  <a href="#live-github-signal"><img
-      width="128"
-      src="./Assets/badges/github-activity.svg"
-      alt="GitHub activity"
-    /></a>
-  <a href="https://ameer-jamal.github.io"><img
-      width="128"
-      src="./Assets/badges/interactive-portfolio.svg"
-      alt="Interactive portfolio"
-    /></a>
-</p>
-
-<br/>
 <p align="center">
   <picture>
     <source media="(max-width: 900px)" srcset="./Assets/signal-mobile.svg">
@@ -69,61 +32,37 @@
 
 <h2 align="center">Featured systems</h2>
 
+<!-- featured-projects:start -->
+<h3 align="center">Recently updated</h3>
+
 <p align="center">
-  <sub>
-    Projects designed to reduce the distance between an engineering problem and a reliable solution.
-  </sub>
+  <a href="https://github.com/Ameer-Jamal/agent-dispatcher"><img
+      width="390"
+      src="./Assets/widgets/featured-1.svg"
+      alt="agent-dispatcher"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
+      width="390"
+      src="./Assets/widgets/featured-2.svg"
+      alt="RepoLens"
+    /></a>
 </p>
 
-<br/>
+<h3 align="center">Most starred</h3>
 
-<!-- FEATURED PROJECTS: CARDS WRAP TO ONE COLUMN ON NARROW SCREENS -->
 <p align="center">
   <a href="https://github.com/Ameer-Jamal/ChatGpt-Material-Dark"><img
       width="390"
-      src="./Assets/widgets/material-dark.svg"
-      alt="ChatGPT Material Dark"
+      src="./Assets/widgets/featured-3.svg"
+      alt="ChatGpt-Material-Dark"
     /></a>
   <a href="https://github.com/Ameer-Jamal/localPilot"><img
       width="390"
-      src="./Assets/widgets/localpilot.svg"
+      src="./Assets/widgets/featured-4.svg"
       alt="localPilot"
     /></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
-      width="390"
-      src="./Assets/widgets/repolens.svg"
-      alt="RepoLens"
-    /></a>
-  <a href="https://github.com/Ameer-Jamal/readableSQL"><img
-      width="390"
-      src="./Assets/widgets/readable-sql.svg"
-      alt="readableSQL"
-    /></a>
-</p>
-
-<br/>
-
-<details>
-  <summary><strong>Explore more projects</strong></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/Ameer-Jamal/RemoveImageBG"><img
-        width="390"
-        src="./Assets/widgets/remove-image-bg.svg"
-        alt="RemoveImageBG"
-      /></a>
-    <a href="https://github.com/Ameer-Jamal/PingPoint"><img
-        width="390"
-        src="./Assets/widgets/pingpoint.svg"
-        alt="PingPoint"
-      /></a>
-  </p>
-</details>
-
-<br/>
+<!-- featured-projects:end -->
 
 <p align="center">
   <a href="https://github.com/Ameer-Jamal?tab=repositories"><picture>
@@ -189,6 +128,19 @@
     /></a>
 </p>
 
+<h3 align="center">AI &amp; MCP</h3>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/ai-tooling-mobile.svg">
+    <img
+      width="100%"
+      src="./Assets/ai-tooling.svg"
+      alt="Coding and chat: Codex, Claude Code, Cursor, Antigravity, OpenCode Go, and ChatGPT. Model runtimes: Ollama and AWS Bedrock. MCP: Agent Dispatcher, RepoLens, agent-memory, Snooze, RelayOps, and SSM Bridge."
+    />
+  </picture>
+</p>
+
 <a id="live-github-signal"></a>
 
 <h2 align="center">GitHub Stats</h2>
@@ -203,7 +155,7 @@
   <img
     width="350"
     src="./Assets/widgets/languages.svg"
-    alt="Ameer Jamal top GitHub languages"
+    alt="Language distribution across Ameer Jamal’s original repositories, excluding the Codex Android distribution"
   />
 </p>
 
@@ -235,60 +187,25 @@
 
 <br/>
 
-<!-- OPEN-SOURCE CHANNELS -->
 <p align="center">
-  <img
-    src="./Assets/divider.svg"
-    width="100%"
-    alt=""
-  />
+  <img src="./Assets/divider.svg" width="100%" alt=""/>
 </p>
 
-<h2 align="center">Channels</h2>
+<h2 align="center">Find me</h2>
 
 <p align="center">
-  <a href="https://greasyfork.org/en/users/1143193-ameer-jamal"><img
-      width="350"
-      src="./Assets/greasyfork-button.svg"
-      alt="Greasy Fork userscripts"
-    /></a>
-  <a href="https://userstyles.world/user/Ameer-Jamal"><img
-      width="350"
-      src="./Assets/userstyles-button.svg"
-      alt="Userstyles.world themes"
-    /></a>
+  <a href="https://ameer-jamal.github.io/"><img src="./Assets/portfolio-channel.svg" width="520" alt="Interactive portfolio"/></a>
 </p>
-
-<br/>
 
 <p align="center">
-  <a href="https://ameer-jamal.github.io"><picture>
-      <source media="(max-width: 900px)" srcset="./Assets/portfolio-channel-mobile.svg">
-      <img
-        src="./Assets/portfolio-channel.svg"
-        width="100%"
-        alt="Interactive portfolio"
-      />
-    </picture></a>
+  <a href="https://greasyfork.org/en/users/1143193-ameer-jamal"><img src="./Assets/greasyfork-button.svg" width="255" alt="Greasy Fork userscripts"/></a>
+  <a href="https://userstyles.world/user/Ameer-Jamal"><img src="./Assets/userstyles-button.svg" width="255" alt="UserStyles.world themes"/></a>
 </p>
 
-<br/>
-
-<!-- CONNECT AND SUPPORT -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ameer-jamal/"><img
-      width="350"
-      src="./Assets/linkedin-button.svg"
-      alt="Connect with Ameer Jamal on LinkedIn"
-    /></a>
-  <a href="https://buymeacoffee.com/ameerjamal"><img
-      width="350"
-      src="./Assets/coffee-button.svg"
-      alt="Support Ameer Jamal's open-source work"
-    /></a>
+  <a href="https://www.linkedin.com/in/ameer-jamal/"><img src="./Assets/linkedin-button.svg" width="255" alt="Ameer Jamal on LinkedIn"/></a>
+  <a href="https://buymeacoffee.com/ameerjamal"><img src="./Assets/coffee-button.svg" width="255" alt="Support my open source projects"/></a>
 </p>
-
-<br/>
 
 <p align="center">
   <picture>

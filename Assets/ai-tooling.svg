@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 306" width="840" height="306">
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#07101C"/>
+      <stop offset="1" stop-color="#111326"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".52" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0h26" fill="none" stroke="#94A3B8" stroke-opacity=".08"/>
+    </pattern>
+    <style>
+      .label { font:700 13px ui-monospace, Menlo, monospace; letter-spacing:1.4px; }
+      .tool { font:600 16px system-ui, sans-serif; fill:#E4EFFB; }
+      .pulse { animation:pulse 3s ease-in-out infinite alternate; }
+      @keyframes pulse { from { opacity:.43; } to { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="305" rx="18" fill="url(#bg)" stroke="#24364C"/>
+  <rect x="1" y="1" width="838" height="304" rx="17" fill="url(#grid)"/>
+  <path d="M18 1H822" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="28" cy="28" r="4" fill="#7DD3FC" class="pulse"/>
+  <text x="42" y="33" class="label" fill="#7DD3FC">CODING &amp; CHAT</text>
+  <rect x="28" y="48" width="77" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="40" y="70" class="tool">Codex</text>
+  <rect x="113" y="48" width="126" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="125" y="70" class="tool">Claude Code</text>
+  <rect x="247" y="48" width="86" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="259" y="70" class="tool">Cursor</text>
+  <rect x="341" y="48" width="118" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="353" y="70" class="tool">Antigravity</text>
+  <rect x="467" y="48" width="130" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="479" y="70" class="tool">OpenCode Go</text>
+  <rect x="605" y="48" width="100" height="33" rx="8" fill="#0C1929" stroke="#7DD3FC" stroke-opacity=".3"/>
+  <text x="617" y="70" class="tool">ChatGPT</text>
+  <circle cx="28" cy="119" r="4" fill="#A78BFA" class="pulse"/>
+  <text x="42" y="124" class="label" fill="#A78BFA">MODEL RUNTIMES</text>
+  <rect x="28" y="139" width="88" height="33" rx="8" fill="#0C1929" stroke="#A78BFA" stroke-opacity=".3"/>
+  <text x="40" y="161" class="tool">Ollama</text>
+  <rect x="124" y="139" width="129" height="33" rx="8" fill="#0C1929" stroke="#A78BFA" stroke-opacity=".3"/>
+  <text x="136" y="161" class="tool">AWS Bedrock</text>
+  <circle cx="28" cy="210" r="4" fill="#5EEAD4" class="pulse"/>
+  <text x="42" y="215" class="label" fill="#5EEAD4">MCP</text>
+  <rect x="28" y="230" width="153" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="40" y="252" class="tool">Agent Dispatcher</text>
+  <rect x="189" y="230" width="103" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="201" y="252" class="tool">RepoLens</text>
+  <rect x="300" y="230" width="136" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="312" y="252" class="tool">agent-memory</text>
+  <rect x="444" y="230" width="91" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="456" y="252" class="tool">Snooze</text>
+  <rect x="543" y="230" width="99" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="555" y="252" class="tool">RelayOps</text>
+  <rect x="650" y="230" width="110" height="33" rx="8" fill="#0C1929" stroke="#5EEAD4" stroke-opacity=".3"/>
+  <text x="662" y="252" class="tool">SSM Bridge</text>
+  <path d="M28 288H812" stroke="url(#edge)" stroke-opacity=".34"/>
+</svg>

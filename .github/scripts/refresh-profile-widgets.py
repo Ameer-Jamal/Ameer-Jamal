@@ -6,10 +6,16 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+from featured_projects import featured_markup, list_repositories, select_projects
+
 SVG = "{http://www.w3.org/2000/svg}"
 ElementTree.register_namespace("", SVG[1:-1])
 
-ASSETS = Path(__file__).resolve().parents[2] / "Assets" / "widgets"
+ROOT = Path(__file__).resolve().parents[2]
+ASSETS = ROOT / "Assets" / "widgets"
+README = ROOT / "README.md"
+FEATURED_START = "<!-- featured-projects:start -->"
+FEATURED_END = "<!-- featured-projects:end -->"
 STATS = "https://github-readme-stats-rosy-delta-12.vercel.app/api"
 ACTIVITY = "https://ameer-readme-activity-graph-ge9y.vercel.app/graph"
 STATS_STYLE = {
@@ -33,23 +39,7 @@ ACTIVITY_STYLE = {
     "border_color": "243247",
     "radius": 16,
 }
-PROJECTS = {
-    "material-dark": "ChatGpt-Material-Dark",
-    "localpilot": "localPilot",
-    "repolens": "RepoLens",
-    "readable-sql": "readableSQL",
-    "remove-image-bg": "RemoveImageBG",
-    "pingpoint": "PingPoint",
-}
-WIDGETS = {
-    name: (
-        f"{STATS}/pin/",
-        {**STATS_STYLE, "repo": repo, "show_owner": "false", "show_icons": "true"},
-        repo,
-    )
-    for name, repo in PROJECTS.items()
-}
-WIDGETS.update(
+WIDGETS = dict(
     stats=(
         STATS,
         {**STATS_STYLE, "show_icons": "true", "include_all_commits": "true", "count_private": "true", "hide_rank": "true"},
@@ -57,7 +47,7 @@ WIDGETS.update(
     ),
     languages=(
         f"{STATS}/top-langs/",
-        {**STATS_STYLE, "layout": "compact", "langs_count": 10},
+        {**STATS_STYLE, "layout": "compact", "langs_count": 10, "exclude_repo": "codex-android"},
         "Most Used Languages",
     ),
     activity=(ACTIVITY, {**ACTIVITY_STYLE, "custom_title": "Contribution Activity"}, "Contribution Activity"),
@@ -149,8 +139,42 @@ def refresh(item):
     return True
 
 
+def refresh_featured():
+    readme = README.read_text(encoding="utf-8")
+    before, marker, rest = readme.partition(FEATURED_START)
+    previous, end, after = rest.partition(FEATURED_END)
+    if not marker or not end or FEATURED_START in rest or FEATURED_END in after:
+        raise ValueError("README must contain exactly one featured-projects block")
+
+    def fetch_project(project):
+        name = project["name"]
+        params = {**STATS_STYLE, "repo": name, "show_owner": "false", "show_icons": "true"}
+        return fetch_svg(f"{STATS}/pin/", params, name)
+
+    try:
+        projects = select_projects(list_repositories())
+        if not projects:
+            raise ValueError("public repo list produced no eligible projects")
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            payloads = list(pool.map(fetch_project, projects))
+    except (OSError, RuntimeError, ValueError, ElementTree.ParseError) as error:
+        print(f"featured projects: kept existing section ({error})")
+        return bool(previous.strip())
+
+    # Fetch the whole set before changing either the displayed cards or their links.
+    for index, payload in enumerate(payloads, start=1):
+        save_widget(ASSETS / f"featured-{index}.svg", payload)
+
+    updated = f"{before}{marker}\n{featured_markup(projects)}\n{end}{after}"
+    if updated != readme:
+        README.write_text(updated, encoding="utf-8")
+        print("README: refreshed featured projects")
+    return True
+
+
 if __name__ == "__main__":
     ASSETS.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(refresh, WIDGETS.items()))
-    raise SystemExit(0 if all(results) else 1)
+    featured = refresh_featured()
+    raise SystemExit(0 if all(results) and featured else 1)
