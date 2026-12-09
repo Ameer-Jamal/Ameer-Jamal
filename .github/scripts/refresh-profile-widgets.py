@@ -53,6 +53,20 @@ WIDGETS = dict(
     activity=(ACTIVITY, {**ACTIVITY_STYLE, "custom_title": "Contribution Activity"}, "Contribution Activity"),
 )
 
+MORE_PROJECTS = {
+    "remove-image-bg": "RemoveImageBG",
+    "pingpoint": "PingPoint",
+    "readable-sql": "readableSQL",
+}
+WIDGETS.update({
+    slug: (
+        f"{STATS}/pin/",
+        {**STATS_STYLE, "repo": name, "show_owner": "false", "show_icons": "true"},
+        name,
+    )
+    for slug, name in MORE_PROJECTS.items()
+})
+
 
 def fetch_svg(endpoint, params, expected):
     request = Request(

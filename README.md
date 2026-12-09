@@ -18,6 +18,17 @@
 </p>
 
 <p align="center">
+  This profile features personal projects and open-source software developed independently of my professional work.
+</p>
+
+<p align="center">
+  <a href="#featured-systems"><img src="./Assets/badges/featured-work.svg" width="110" alt="Featured work"/></a>
+  <a href="#engineering-surface-area"><img src="./Assets/badges/engineering-range.svg" width="110" alt="Engineering range"/></a>
+  <a href="#live-github-signal"><img src="./Assets/badges/github-activity.svg" width="110" alt="GitHub activity"/></a>
+  <a href="https://ameer-jamal.github.io/"><img src="./Assets/badges/interactive-portfolio.svg" width="110" alt="Interactive portfolio"/></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(max-width: 900px)" srcset="./Assets/signal-mobile.svg">
     <img
@@ -32,19 +43,28 @@
 
 <h2 align="center">Featured systems</h2>
 
+<p align="center">
+  Projects designed to reduce the distance between an engineering problem and a reliable solution.
+</p>
+
 <!-- featured-projects:start -->
 <h3 align="center">Recently updated</h3>
 
 <p align="center">
   <a href="https://github.com/Ameer-Jamal/agent-dispatcher"><img
-      width="390"
+      width="270"
       src="./Assets/widgets/featured-1.svg"
       alt="agent-dispatcher"
     /></a>
   <a href="https://github.com/Ameer-Jamal/RepoLens"><img
-      width="390"
+      width="270"
       src="./Assets/widgets/featured-2.svg"
       alt="RepoLens"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/raycast-restart-app"><img
+      width="270"
+      src="./Assets/widgets/featured-3.svg"
+      alt="raycast-restart-app"
     /></a>
 </p>
 
@@ -52,17 +72,37 @@
 
 <p align="center">
   <a href="https://github.com/Ameer-Jamal/ChatGpt-Material-Dark"><img
-      width="390"
-      src="./Assets/widgets/featured-3.svg"
+      width="270"
+      src="./Assets/widgets/featured-4.svg"
       alt="ChatGpt-Material-Dark"
     /></a>
   <a href="https://github.com/Ameer-Jamal/localPilot"><img
-      width="390"
-      src="./Assets/widgets/featured-4.svg"
+      width="270"
+      src="./Assets/widgets/featured-5.svg"
       alt="localPilot"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/readableSQL"><img
+      width="270"
+      src="./Assets/widgets/featured-6.svg"
+      alt="readableSQL"
     /></a>
 </p>
 <!-- featured-projects:end -->
+
+<details>
+<summary><strong>Explore more projects</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/Ameer-Jamal/RemoveImageBG"><img src="./Assets/widgets/remove-image-bg.svg" width="270" alt="RemoveImageBG"/></a>
+  <a href="https://github.com/Ameer-Jamal/PingPoint"><img src="./Assets/widgets/pingpoint.svg" width="270" alt="PingPoint"/></a>
+  <a href="https://github.com/Ameer-Jamal/readableSQL"><img src="./Assets/widgets/readable-sql.svg" width="270" alt="readableSQL"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ameer-Jamal/GitDiffExtractor">GitDiffExtractor (now RepoLens)</a>
+</p>
+
+</details>
 
 <p align="center">
   <a href="https://github.com/Ameer-Jamal?tab=repositories"><picture>
@@ -116,6 +156,17 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/ai-tooling-mobile.svg">
+    <img
+      width="100%"
+      src="./Assets/ai-tooling.svg"
+      alt="AI and MCP. Coding and chat: Codex, Claude Code, Cursor, Antigravity, OpenCode Go, and ChatGPT. Model runtimes: Ollama and AWS Bedrock. MCP: Agent Dispatcher, RepoLens, agent-memory, Snooze, RelayOps, and SSM Bridge."
+    />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/Ameer-Jamal?tab=repositories&q=&type=&language=typescript"><img
       height="28"
       src="./Assets/badges/explore-typescript.svg"
@@ -126,19 +177,6 @@
       src="./Assets/badges/explore-python.svg"
       alt="Explore Python repositories"
     /></a>
-</p>
-
-<h3 align="center">AI &amp; MCP</h3>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 900px)" srcset="./Assets/ai-tooling-mobile.svg">
-    <img
-      width="100%"
-      src="./Assets/ai-tooling.svg"
-      alt="Coding and chat: Codex, Claude Code, Cursor, Antigravity, OpenCode Go, and ChatGPT. Model runtimes: Ollama and AWS Bedrock. MCP: Agent Dispatcher, RepoLens, agent-memory, Snooze, RelayOps, and SSM Bridge."
-    />
-  </picture>
 </p>
 
 <a id="live-github-signal"></a>

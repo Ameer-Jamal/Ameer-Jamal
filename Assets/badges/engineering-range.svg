@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" width="132" height="32">
+  <rect x=".5" y=".5" width="131" height="31" rx="8" fill="#0B1421" stroke="#29384D"/>
+  <rect x="5" y="5" width="22" height="22" rx="6" fill="#A78BFA" fill-opacity=".12"/>
+  <path d="M11 9 8 13l3 4m3-8 3 4-3 4" transform="translate(3 3)" stroke="#A78BFA" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="31" y="20.5" font-family="system-ui, sans-serif" font-size="10.35" font-weight="650" fill="#DBE9FA">Engineering range</text>
+</svg>

@@ -19,7 +19,8 @@ EXCLUDED_NAMES = {
 API_URL = f"https://api.github.com/users/{OWNER}/repos"
 PER_PAGE = 100
 MAX_PAGES = 20
-CARD_WIDTH = 390
+PROJECTS_PER_GROUP = 3
+CARD_WIDTH = 270
 WIDGET_DIR = "./Assets/widgets"
 REPOSITORY_NAME = re.compile(r"[A-Za-z0-9_.-]{1,100}")
 
@@ -58,9 +59,9 @@ def _eligible(repo):
 
 
 def select_projects(repositories):
-    """Return up to four repos: two most recently pushed, then two most starred.
+    """Return up to six repos: three most recently pushed, then three most starred.
 
-    The starred pair never repeats a recently updated repo. Fewer repos are
+    The starred group never repeats a recently updated repo. Fewer repos are
     returned when the eligible pool is small.
     """
     if not isinstance(repositories, (list, tuple)):
@@ -72,13 +73,13 @@ def select_projects(repositories):
 
     recent = sorted(
         pool.values(), key=lambda r: (-_parse_time(r.get("pushed_at")),) + name_key(r)
-    )[:2]
+    )[:PROJECTS_PER_GROUP]
     taken = {repo["name"].casefold() for repo in recent}
     remaining = [repo for name, repo in pool.items() if name not in taken]
     starred = sorted(
         remaining,
         key=lambda r: (-_stars(r), -_parse_time(r.get("pushed_at"))) + name_key(r),
-    )[:2]
+    )[:PROJECTS_PER_GROUP]
     return recent + starred
 
 
@@ -139,8 +140,9 @@ def featured_markup(projects):
     """Return HTML with a 'Recently updated' row and a 'Most starred' row."""
     cards = [_card(repo, i) for i, repo in enumerate(projects, start=1)]
     rows = []
-    if cards[:2]:
-        rows.append(_row("Recently updated", cards[:2]))
-    if cards[2:]:
-        rows.append(_row("Most starred", cards[2:]))
+    recent, starred = cards[:PROJECTS_PER_GROUP], cards[PROJECTS_PER_GROUP:]
+    if recent:
+        rows.append(_row("Recently updated", recent))
+    if starred:
+        rows.append(_row("Most starred", starred))
     return "\n\n".join(rows)
