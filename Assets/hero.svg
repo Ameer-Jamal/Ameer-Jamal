@@ -75,12 +75,18 @@
         50% { transform: translate(-14px, 16px); }
       }
       @keyframes dash { to { stroke-dashoffset: -300; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .scan { opacity: 0; }
+      }
     </style>
   </defs>
 
   <rect width="1200" height="440" rx="28" fill="url(#bg)"/>
   <rect width="1200" height="440" rx="28" fill="url(#grid)"/>
-  <rect width="1200" height="440" rx="28" stroke="#30363D"/>
+  <rect x=".5" y=".5" width="1199" height="439" rx="28" stroke="#30363D"/>
+  <path d="M28 1H1172" stroke="url(#accent)" stroke-opacity=".75"/>
+  <path d="M70 405H1126" stroke="url(#accent)" stroke-opacity=".22"/>
 
   <circle class="float-a" cx="952" cy="126" r="220" fill="url(#orbBlue)"/>
   <circle class="float-b" cx="310" cy="352" r="190" fill="url(#orbPurple)"/>
@@ -124,6 +130,9 @@
     <text x="810" y="110" class="mono" font-size="10" fill="#8B949E">LIVE SYSTEM MAP</text>
 
     <g clip-path="url(#panelClip)">
+      <path d="M786 290H851l29-29h42m70-98h36l27-27h23" stroke="url(#accent)" stroke-opacity=".26"/>
+      <path class="dash" d="M846 167L931 132L1013 175L968 252L870 250Z"
+            stroke="url(#accent)" stroke-opacity=".65" stroke-width="1.7"/>
       <rect class="scan" x="760" y="72" width="342" height="2" fill="url(#accent)" opacity=".75"/>
 
       <path d="M846 167L931 132L1013 175L968 252L870 250L846 167Z" stroke="#58A6FF" stroke-opacity=".35"/>

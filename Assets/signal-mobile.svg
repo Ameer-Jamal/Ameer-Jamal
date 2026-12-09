@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 114" width="480" height="114">
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".55" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <style>
+      .signal { animation: pulse 3s ease-in-out infinite alternate; }
+      .offset { animation-delay: 1.5s; }
+      @keyframes pulse { from { opacity:.45; } to { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { .signal { animation:none; } }
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="479" height="113" rx="17" fill="#08111E" stroke="#243247"/>
+  <path d="M17 1h446" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M240 17v80M20 57h440" stroke="#243247"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="16" fill="#C8D5E6">
+    <circle class="signal" cx="27" cy="35" r="3.5" fill="#7DD3FC"/>
+    <text x="42" y="41">PRODUCTION SYSTEMS</text>
+    <circle class="signal offset" cx="260" cy="35" r="3.5" fill="#A78BFA"/>
+    <text x="275" y="41">AI DEVELOPER TOOLS</text>
+    <circle class="signal offset" cx="27" cy="79" r="3.5" fill="#A78BFA"/>
+    <text x="42" y="85">AUTOMATION</text>
+    <circle class="signal" cx="260" cy="79" r="3.5" fill="#7DD3FC"/>
+    <text x="275" y="85">OPEN SOURCE</text>
+  </g>
+</svg>

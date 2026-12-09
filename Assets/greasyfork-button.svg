@@ -28,8 +28,8 @@
   <rect x="14" y="10" width="56" height="48" rx="12" fill="#0B1727" stroke="#7DD3FC" stroke-opacity=".35"/>
   <image href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjN0REM0ZDIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGFtcGVybW9ua2V5PC90aXRsZT48cGF0aCBkPSJNNS45NTUuMDAyQzMtLjA3MS4yNzUgMi4zODYuMDQzIDUuMzM1Yy0uMDY5IDMuMzItLjAxMSA2LjY0Ni0uMDMgOS45NjkuMDYgMS44Ny0uMjc2IDMuODczLjcxNSA1LjU3MyAxLjA4MyAyLjA3NiAzLjQ1NiAzLjI4OCA1Ljc3IDMuMTA1IDQuMDAzLS4wMTEgOC4wMDguMDIyIDEyLjAxMS0uMDE3IDIuOTUzLS4xNTYgNS40NzgtMi44MTUgNS40ODItNS43NzItLjAwNy00LjIzNS4wMjMtOC40NzMtLjAxNS0xMi43MDhDMjMuODIgMi41MzMgMjEuMTYuMDA3IDE4LjIwNS4wMDNjLTQuMDgzLS4wMDUtOC4xNjcgMC0xMi4yNS0uMDAyem0uNDQ3IDEyLjY4M2MyLjMzMy0uMDQ2IDQuNTA2IDEuODA1IDQuODMgNC4xMTYuNDEyIDIuMjg3LTEuMDU2IDQuNzE2LTMuMjc0IDUuNDExLTIuMTg3Ljc4My00LjgyNS0uMjY4LTUuODc0LTIuMzQxLTEuMTM3LTIuMDM5LS41Mi00LjgyNyAxLjM3LTYuMTk3YTQuODk2IDQuODk2IDAgMDEyLjk0OC0uOTl6bTExLjI0NSAwYzIuMzMzLS4wNDYgNC41MDUgMS44MDUgNC44MjkgNC4xMTYuNDEzIDIuMjg3LTEuMDU2IDQuNzE2LTMuMjczIDUuNDExLTIuMTg4Ljc4My00LjgyNS0uMjY4LTUuODc1LTIuMzQxLTEuMTM2LTIuMDM5LS41Mi00LjgyNyAxLjM3LTYuMTk3YTQuODk2IDQuODk2IDAgMDEyLjk0OS0uOTl6Ii8+PC9zdmc+" x="22" y="14" width="40" height="40" preserveAspectRatio="xMidYMid meet"/>
   <circle cx="573" cy="34" r="4" fill="#7DD3FC" filter="url(#glow)" class="pulse"/>
-  <text x="88" y="29" class="mono" font-size="12" font-weight="800" letter-spacing="1.4" fill="#E5EEF9">GREASY FORK</text>
-  <text x="88" y="48" class="sans" font-size="11.5" fill="#8294AB">Userscripts and browser workflow automation</text>
+  <text x="88" y="29" class="mono" font-size="20" font-weight="800" letter-spacing="1.4" fill="#E5EEF9">GREASY FORK</text>
+  <text x="88" y="48" class="sans" font-size="16" fill="#8294AB">Userscripts and browser workflow automation</text>
   <g class="arrow">
     <path d="M548 34H564M558 28L564 34L558 40"
           stroke="#7DD3FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>

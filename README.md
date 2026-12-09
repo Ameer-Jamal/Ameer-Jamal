@@ -1,16 +1,19 @@
 <p align="center">
-  <img
-    src="./Assets/hero.svg"
-    width="100%"
-    alt="Ameer Jamal — Senior Full-Stack Engineer building production systems, AI tools, and automation"
-  />
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/hero-mobile.svg">
+    <img
+      src="./Assets/hero.svg"
+      width="100%"
+      alt="Ameer Jamal — Senior Full-Stack Engineer building production systems, AI tools, and automation"
+    />
+  </picture>
 </p>
 
 <!-- PROFESSIONAL POSITION -->
 <div align="center">
   <img
     width="100%"
-    src="https://github.com/user-attachments/assets/2d06d1d6-833b-4081-ae56-874aec322f86"
+    src="./Assets/professional-position.webp"
     alt="Senior Full-Stack Engineer at Octave | ETQ"
   />
 
@@ -25,51 +28,42 @@
 
 <!-- SIGNED-IN AND SIGNED-OUT SAFE NAVIGATION -->
 <p align="center">
-  <a href="#featured-systems">
-    <img
-      height="30"
-      src="https://img.shields.io/badge/FEATURED_WORK-0B1220?style=for-the-badge&logo=github&logoColor=7DD3FC"
+  <a href="#featured-systems"><img
+      width="128"
+      src="./Assets/badges/featured-work.svg"
       alt="Featured work"
-    />
-  </a>
-  &nbsp;&nbsp;
-  <a href="#engineering-surface-area">
-    <img
-      height="30"
-      src="https://img.shields.io/badge/ENGINEERING_RANGE-0B1220?style=for-the-badge&logo=stackblitz&logoColor=A78BFA"
+    /></a>
+  <a href="#engineering-surface-area"><img
+      width="128"
+      src="./Assets/badges/engineering-range.svg"
       alt="Engineering range"
-    />
-  </a>
+    /></a>
 </p>
 
 <p align="center">
-  <a href="#live-github-signal">
-    <img
-      height="30"
-      src="https://img.shields.io/badge/GITHUB_ACTIVITY-0B1220?style=for-the-badge&logo=githubactions&logoColor=60A5FA"
+  <a href="#live-github-signal"><img
+      width="128"
+      src="./Assets/badges/github-activity.svg"
       alt="GitHub activity"
-    />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://ameer-jamal.github.io">
-    <img
-      height="30"
-      src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=019DF4"
+    /></a>
+  <a href="https://ameer-jamal.github.io"><img
+      width="128"
+      src="./Assets/badges/interactive-portfolio.svg"
       alt="Interactive portfolio"
-    />
-  </a>
+    /></a>
 </p>
 
 <br/>
 <p align="center">
-  <img
-    src="./Assets/signal.svg"
-    width="100%"
-    alt="Production systems, AI developer tools, engineering automation, and open source"
-  />
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/signal-mobile.svg">
+    <img
+      src="./Assets/signal.svg"
+      width="100%"
+      alt="Production systems, AI developer tools, engineering automation, and open source"
+    />
+  </picture>
 </p>
-
-<br/>
 
 <a id="featured-systems"></a>
 
@@ -83,42 +77,31 @@
 
 <br/>
 
-<!-- FEATURED PROJECTS: ROW 1 -->
+<!-- FEATURED PROJECTS: CARDS WRAP TO ONE COLUMN ON NARROW SCREENS -->
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/ChatGpt-Material-Dark">
-    <img
-      width="48%"
-      src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=ChatGpt-Material-Dark&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+  <a href="https://github.com/Ameer-Jamal/ChatGpt-Material-Dark"><img
+      width="390"
+      src="./Assets/widgets/material-dark.svg"
       alt="ChatGPT Material Dark"
-    />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Ameer-Jamal/localPilot">
-    <img
-      width="48%"
-      src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=localPilot&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/localPilot"><img
+      width="390"
+      src="./Assets/widgets/localpilot.svg"
       alt="localPilot"
-    />
-  </a>
+    /></a>
 </p>
 
-<!-- FEATURED PROJECTS: ROW 2 -->
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/GitDiffExtractor">
-    <img
-      width="48%"
-      src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=GitDiffExtractor&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
-      alt="GitDiffExtractor"
-    />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Ameer-Jamal/readableSQL">
-    <img
-      width="48%"
-      src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=readableSQL&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
+      width="390"
+      src="./Assets/widgets/repolens.svg"
+      alt="RepoLens"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/readableSQL"><img
+      width="390"
+      src="./Assets/widgets/readable-sql.svg"
       alt="readableSQL"
-    />
-  </a>
+    /></a>
 </p>
 
 <br/>
@@ -127,105 +110,99 @@
   <summary><strong>Explore more projects</strong></summary>
   <br/>
   <p align="center">
-    <a href="https://github.com/Ameer-Jamal/RemoveImageBG">
-      <img
-        width="48%"
-        src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=RemoveImageBG&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+    <a href="https://github.com/Ameer-Jamal/RemoveImageBG"><img
+        width="390"
+        src="./Assets/widgets/remove-image-bg.svg"
         alt="RemoveImageBG"
-      />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Ameer-Jamal/PingPoint">
-      <img
-        width="48%"
-        src="https://github-readme-stats-rosy-delta-12.vercel.app/api/pin/?username=Ameer-Jamal&repo=PingPoint&show_owner=false&show_icons=true&border_radius=16&title_color=7DD3FC&text_color=94A3B8&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+      /></a>
+    <a href="https://github.com/Ameer-Jamal/PingPoint"><img
+        width="390"
+        src="./Assets/widgets/pingpoint.svg"
         alt="PingPoint"
-      />
-    </a>
+      /></a>
   </p>
 </details>
 
 <br/>
 
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal?tab=repositories">
-    <img
-      src="./Assets/repositories-cta.svg"
-      width="100%"
-      alt="Explore all repositories"
-    />
-  </a>
+  <a href="https://github.com/Ameer-Jamal?tab=repositories"><picture>
+      <source media="(max-width: 900px)" srcset="./Assets/repositories-cta-mobile.svg">
+      <img
+        src="./Assets/repositories-cta.svg"
+        width="100%"
+        alt="Explore all repositories"
+      />
+    </picture></a>
 </p>
-
-<br/>
 
 <a id="engineering-surface-area"></a>
 
 <h2 align="center">Engineering surface area</h2>
 
 <p align="center">
-  <img
-    src="./Assets/capabilities.svg"
-    width="100%"
-    alt="Product engineering, AI developer tooling, cloud systems, engineering automation, and developer experience"
-  />
-</p>
-
-<br/>
-
-<h2 align="center">Technology Focus</h2>
-
-<p align="center">
-  <img
-    src="./Assets/stack-primary.svg"
-    width="100%"
-    alt="Java, Spring Boot, Angular, TypeScript, JavaScript, Python, AWS, Docker, MySQL, and PostgreSQL"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="./Assets/stack-tools.svg"
-    width="100%"
-    alt="Git, GitHub, Bitbucket, Maven, Gradle, IntelliJ IDEA, PyCharm, Visual Studio Code, Linux, and macOS"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ameer-Jamal?tab=repositories&q=&type=&language=typescript">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/capabilities-mobile.svg">
     <img
+      src="./Assets/capabilities.svg"
+      width="100%"
+      alt="Product engineering, AI developer tooling, cloud systems, engineering automation, and developer experience"
+    />
+  </picture>
+</p>
+
+
+<h2 align="center">Technology focus</h2>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/stack-primary-mobile.svg">
+    <img
+      src="./Assets/stack-primary.svg"
+      width="100%"
+      alt="Java, Spring Boot, Angular, TypeScript, JavaScript, Python, AWS, Docker, MySQL, and PostgreSQL"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/stack-tools-mobile.svg">
+    <img
+      src="./Assets/stack-tools.svg"
+      width="100%"
+      alt="Git, GitHub, Bitbucket, Maven, Gradle, IntelliJ IDEA, PyCharm, Visual Studio Code, Linux, and macOS"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ameer-Jamal?tab=repositories&q=&type=&language=typescript"><img
       height="28"
-      src="https://img.shields.io/badge/EXPLORE_TYPESCRIPT-111827?style=flat-square&logo=typescript&logoColor=3178C6"
+      src="./Assets/badges/explore-typescript.svg"
       alt="Explore TypeScript repositories"
-    />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Ameer-Jamal?tab=repositories&q=&type=&language=python">
-    <img
+    /></a>
+  <a href="https://github.com/Ameer-Jamal?tab=repositories&q=&type=&language=python"><img
       height="28"
-      src="https://img.shields.io/badge/EXPLORE_PYTHON-111827?style=flat-square&logo=python&logoColor=F7DF1E"
+      src="./Assets/badges/explore-python.svg"
       alt="Explore Python repositories"
-    />
-  </a>
+    /></a>
 </p>
-
-<br/>
 
 <a id="live-github-signal"></a>
 
 <h2 align="center">GitHub Stats</h2>
 
-<!-- GITHUB STATISTICS -->
+<!-- VERCEL WIDGETS ARE SYNCED BY .github/workflows/profile-widgets.yml -->
 <p align="center">
   <img
-    width="48%"
-    src="https://github-readme-stats-rosy-delta-12.vercel.app/api?username=Ameer-Jamal&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&border_radius=16&title_color=7DD3FC&text_color=C8D5E6&icon_color=A78BFA&bg_color=070D18&border_color=243247"
+    width="350"
+    src="./Assets/widgets/stats.svg"
     alt="Ameer Jamal GitHub statistics"
   />
-  &nbsp;
   <img
-    width="48%"
-    src="https://github-readme-stats-rosy-delta-12.vercel.app/api/top-langs/?username=Ameer-Jamal&layout=compact&langs_count=10&border_radius=16&title_color=7DD3FC&text_color=C8D5E6&bg_color=070D18&border_color=243247"
+    width="350"
+    src="./Assets/widgets/languages.svg"
     alt="Ameer Jamal top GitHub languages"
   />
 </p>
@@ -234,13 +211,20 @@
 
 <!-- CONTRIBUTION ACTIVITY -->
 <p align="center">
-  <img
-    width="100%"
-    src="https://ameer-readme-activity-graph-ge9y.vercel.app/graph?username=Ameer-Jamal&bg_color=070D18&color=94A3B8&line=38BDF8&point=A78BFA&area=true&area_color=1D4ED8&hide_border=false&border_color=243247&radius=16&custom_title=Contribution%20Activity"
-    alt="Ameer Jamal contribution activity"
-  />
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/widgets/activity-mobile.svg">
+    <img
+      width="100%"
+      src="./Assets/widgets/activity.svg"
+      alt="Line chart of Ameer Jamal’s GitHub contributions over the last 31 days"
+    />
+  </picture>
 </p>
- 
+
+<p align="center">
+  <a href="https://github.com/Ameer-Jamal#js-contribution-activity"><sub>View live GitHub activity ↗</sub></a>
+</p>
+
 <p align="center">
   <img
     src="./Assets/snake.svg"
@@ -254,7 +238,7 @@
 <!-- OPEN-SOURCE CHANNELS -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:3B82F6,100:A78BFA"
+    src="./Assets/divider.svg"
     width="100%"
     alt=""
   />
@@ -263,62 +247,56 @@
 <h2 align="center">Channels</h2>
 
 <p align="center">
-  <a href="https://greasyfork.org/en/users/1143193-ameer-jamal">
-    <img
-      width="48%"
+  <a href="https://greasyfork.org/en/users/1143193-ameer-jamal"><img
+      width="350"
       src="./Assets/greasyfork-button.svg"
       alt="Greasy Fork userscripts"
-    />
-  </a>
-  &nbsp;
-  <a href="https://userstyles.world/user/Ameer-Jamal">
-    <img
-      width="48%"
+    /></a>
+  <a href="https://userstyles.world/user/Ameer-Jamal"><img
+      width="350"
       src="./Assets/userstyles-button.svg"
       alt="Userstyles.world themes"
-    />
-  </a>
+    /></a>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="https://ameer-jamal.github.io">
-    <img
-      src="./Assets/portfolio-channel.svg"
-      width="100%"
-      alt="Interactive portfolio"
-    />
-  </a>
+  <a href="https://ameer-jamal.github.io"><picture>
+      <source media="(max-width: 900px)" srcset="./Assets/portfolio-channel-mobile.svg">
+      <img
+        src="./Assets/portfolio-channel.svg"
+        width="100%"
+        alt="Interactive portfolio"
+      />
+    </picture></a>
 </p>
 
 <br/>
 
 <!-- CONNECT AND SUPPORT -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ameer-jamal/">
-    <img
-      width="48%"
+  <a href="https://www.linkedin.com/in/ameer-jamal/"><img
+      width="350"
       src="./Assets/linkedin-button.svg"
       alt="Connect with Ameer Jamal on LinkedIn"
-    />
-  </a>
-  &nbsp;
-  <a href="https://buymeacoffee.com/ameerjamal">
-    <img
-      width="48%"
+    /></a>
+  <a href="https://buymeacoffee.com/ameerjamal"><img
+      width="350"
       src="./Assets/coffee-button.svg"
       alt="Support Ameer Jamal's open-source work"
-    />
-  </a>
+    /></a>
 </p>
 
 <br/>
 
 <p align="center">
-  <img
-    src="./Assets/footer.svg"
-    width="100%"
-    alt="Build useful systems. Remove friction. Ship with intent."
-  />
+  <picture>
+    <source media="(max-width: 900px)" srcset="./Assets/footer-mobile.svg">
+    <img
+      src="./Assets/footer.svg"
+      width="100%"
+      alt="Build useful systems. Remove friction. Ship with intent."
+    />
+  </picture>
 </p>
