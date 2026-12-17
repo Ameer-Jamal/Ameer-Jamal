@@ -51,15 +51,15 @@
 <h3 align="center">Recently updated</h3>
 
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/agent-dispatcher"><img
-      width="270"
-      src="./Assets/widgets/featured-1.svg"
-      alt="agent-dispatcher"
-    /></a>
   <a href="https://github.com/Ameer-Jamal/RepoLens"><img
       width="270"
-      src="./Assets/widgets/featured-2.svg"
+      src="./Assets/widgets/featured-1.svg"
       alt="RepoLens"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/agent-dispatcher"><img
+      width="270"
+      src="./Assets/widgets/featured-2.svg"
+      alt="agent-dispatcher"
     /></a>
   <a href="https://github.com/Ameer-Jamal/raycast-restart-app"><img
       width="270"
