@@ -1,7 +1,7 @@
 <svg
         width="400"
-        height="150"
-        viewBox="0 0 400 150"
+        height="140"
+        viewBox="0 0 400 140"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -86,7 +86,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >agent-dispatcher</text>
+      >RelayOps</text>
     </g>
       </g>
 
@@ -99,10 +99,10 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Local MCP dispatcher for subscription-backed coding agents,</tspan><tspan dy="1.2em" x="25">with task routing, durable execution, and Codex allowance</tspan><tspan dy="1.2em" x="25">protection.</tspan>
+      <tspan dy="1.2em" x="25">Local-first Microsoft Teams automation with an MCP server</tspan><tspan dy="1.2em" x="25">and searchable destinations.</tspan>
     </text>
 
-    <g transform="translate(30, 75)">
+    <g transform="translate(30, 65)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
       <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
