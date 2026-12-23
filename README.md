@@ -51,20 +51,20 @@
 <h3 align="center">Recently updated</h3>
 
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/Android-ADB-Monitor"><img
+  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
       width="270"
       src="./Assets/widgets/featured-1.svg"
-      alt="Android-ADB-Monitor"
+      alt="RepoLens"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/RelayOps"><img
+  <a href="https://github.com/Ameer-Jamal/HiveMind"><img
       width="270"
       src="./Assets/widgets/featured-2.svg"
-      alt="RelayOps"
+      alt="HiveMind"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/agent-memory"><img
+  <a href="https://github.com/Ameer-Jamal/Android-ADB-Monitor"><img
       width="270"
       src="./Assets/widgets/featured-3.svg"
-      alt="agent-memory"
+      alt="Android-ADB-Monitor"
     /></a>
 </p>
 

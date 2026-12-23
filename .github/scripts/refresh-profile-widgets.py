@@ -21,7 +21,6 @@ ACTIVITY = "https://ameer-readme-activity-graph-ge9y.vercel.app/graph"
 STATS_STYLE = {
     "username": "Ameer-Jamal",
     "border_radius": 16,
-    "disable_animations": "true",
     "title_color": "7DD3FC",
     "text_color": "C8D5E6",
     "icon_color": "A78BFA",
@@ -89,6 +88,11 @@ def fetch_svg(endpoint, params, expected):
         for attribute in element.attrib:
             if attribute.lower().startswith("on"):
                 raise ValueError("unexpected SVG event handler")
+    if endpoint.startswith(STATS):
+        # The pin service disables motion even when the request omits that option.
+        instant = b"* { animation-duration: 0s !important; animation-delay: 0s !important; }"
+        reduced = b"@media (prefers-reduced-motion: reduce) { " + instant + b" }"
+        payload = payload.replace(instant, b"").replace(b"</style>", reduced + b"\n        </style>", 1)
     return b"\n".join(line.rstrip() for line in payload.strip().splitlines()) + b"\n"
 
 

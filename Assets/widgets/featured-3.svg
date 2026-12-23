@@ -46,7 +46,8 @@
         }
       }
 
-          * { animation-duration: 0s !important; animation-delay: 0s !important; }
+
+        @media (prefers-reduced-motion: reduce) { * { animation-duration: 0s !important; animation-delay: 0s !important; } }
         </style>
 
 
@@ -86,7 +87,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >agent-memory</text>
+      >Android-ADB-Monitor</text>
     </g>
       </g>
 
@@ -99,14 +100,14 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Shared Markdown memory for Claude Code, Codex, Cursor, and</tspan><tspan dy="1.2em" x="25">Antigravity. Learn once, reuse across agents. Obsidian</tspan><tspan dy="1.2em" x="25">optional.</tspan>
+      <tspan dy="1.2em" x="25">Android ADB Monitor for USB debugging and wireless</tspan><tspan dy="1.2em" x="25">debugging. View active Wi-Fi clients, paired devices, IP</tspan><tspan dy="1.2em" x="25">addresses and connection alerts with Shizuku.</tspan>
     </text>
 
     <g transform="translate(30, 75)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#f1e05a" />
-      <text data-testid="lang-name" class="gray" x="15">JavaScript</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#b07219" />
+      <text data-testid="lang-name" class="gray" x="15">Java</text>
     </g>
     </g>
     </g>

@@ -46,7 +46,8 @@
         }
       }
 
-          * { animation-duration: 0s !important; animation-delay: 0s !important; }
+
+        @media (prefers-reduced-motion: reduce) { * { animation-duration: 0s !important; animation-delay: 0s !important; } }
         </style>
 
 
@@ -86,7 +87,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >RelayOps</text>
+      >HiveMind</text>
     </g>
       </g>
 
@@ -99,7 +100,7 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Local-first Microsoft Teams automation with an MCP server</tspan><tspan dy="1.2em" x="25">and searchable destinations.</tspan>
+      <tspan dy="1.2em" x="25">Local memory, dispatch, snooze, and gateway for coding</tspan><tspan dy="1.2em" x="25">agents.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
