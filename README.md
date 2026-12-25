@@ -51,20 +51,20 @@
 <h3 align="center">Recently updated</h3>
 
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
-      width="270"
-      src="./Assets/widgets/featured-1.svg"
-      alt="RepoLens"
-    /></a>
   <a href="https://github.com/Ameer-Jamal/HiveMind"><img
       width="270"
-      src="./Assets/widgets/featured-2.svg"
+      src="./Assets/widgets/featured-1.svg"
       alt="HiveMind"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/Android-ADB-Monitor"><img
+  <a href="https://github.com/Ameer-Jamal/obsidian-export-mermaid-diagrams"><img
+      width="270"
+      src="./Assets/widgets/featured-2.svg"
+      alt="obsidian-export-mermaid-diagrams"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
       width="270"
       src="./Assets/widgets/featured-3.svg"
-      alt="Android-ADB-Monitor"
+      alt="RepoLens"
     /></a>
 </p>
 
