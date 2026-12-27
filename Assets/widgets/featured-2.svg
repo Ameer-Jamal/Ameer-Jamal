@@ -87,7 +87,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >obsidian-export-mermaid-diagrams</text>
+      >KeepSongbook</text>
     </g>
       </g>
 
@@ -100,14 +100,14 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Obsidian plugin to copy/save rendered Mermaid diagrams as</tspan><tspan dy="1.2em" x="25">SVG or PNG</tspan>
+      <tspan dy="1.2em" x="25">A full-screen, multi-column song reader and editor for</tspan><tspan dy="1.2em" x="25">Google Keep</tspan>
     </text>
 
     <g transform="translate(30, 65)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
-      <text data-testid="lang-name" class="gray" x="15">TypeScript</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#f1e05a" />
+      <text data-testid="lang-name" class="gray" x="15">JavaScript</text>
     </g>
     </g>
     </g>

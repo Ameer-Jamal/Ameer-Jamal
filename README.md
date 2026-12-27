@@ -56,15 +56,15 @@
       src="./Assets/widgets/featured-1.svg"
       alt="HiveMind"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/obsidian-export-mermaid-diagrams"><img
+  <a href="https://github.com/Ameer-Jamal/KeepSongbook"><img
       width="270"
       src="./Assets/widgets/featured-2.svg"
-      alt="obsidian-export-mermaid-diagrams"
+      alt="KeepSongbook"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/RepoLens"><img
+  <a href="https://github.com/Ameer-Jamal/obsidian-export-mermaid-diagrams"><img
       width="270"
       src="./Assets/widgets/featured-3.svg"
-      alt="RepoLens"
+      alt="obsidian-export-mermaid-diagrams"
     /></a>
 </p>
 
