@@ -56,15 +56,15 @@
       src="./Assets/widgets/featured-1.svg"
       alt="HiveMind"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/KeepSongbook"><img
+  <a href="https://github.com/Ameer-Jamal/desk-follow"><img
       width="270"
       src="./Assets/widgets/featured-2.svg"
-      alt="KeepSongbook"
+      alt="desk-follow"
     /></a>
-  <a href="https://github.com/Ameer-Jamal/obsidian-export-mermaid-diagrams"><img
+  <a href="https://github.com/Ameer-Jamal/SSM-Bridge"><img
       width="270"
       src="./Assets/widgets/featured-3.svg"
-      alt="obsidian-export-mermaid-diagrams"
+      alt="SSM-Bridge"
     /></a>
 </p>
 

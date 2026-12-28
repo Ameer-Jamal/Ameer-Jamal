@@ -1,7 +1,7 @@
 <svg
         width="400"
-        height="140"
-        viewBox="0 0 400 140"
+        height="150"
+        viewBox="0 0 400 150"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -87,7 +87,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >obsidian-export-mermaid-diagrams</text>
+      >SSM-Bridge</text>
     </g>
       </g>
 
@@ -100,14 +100,14 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Obsidian plugin to copy/save rendered Mermaid diagrams as</tspan><tspan dy="1.2em" x="25">SVG or PNG</tspan>
+      <tspan dy="1.2em" x="25">SSM Bridge is a local MCP server and terminal CLI for</tspan><tspan dy="1.2em" x="25">running commands and moving files on AWS SSM-managed Linux</tspan><tspan dy="1.2em" x="25">instances.</tspan>
     </text>
 
-    <g transform="translate(30, 65)">
+    <g transform="translate(30, 75)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
-      <text data-testid="lang-name" class="gray" x="15">TypeScript</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3572A5" />
+      <text data-testid="lang-name" class="gray" x="15">Python</text>
     </g>
     </g>
     </g>
