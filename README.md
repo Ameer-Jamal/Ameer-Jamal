@@ -51,20 +51,20 @@
 <h3 align="center">Recently updated</h3>
 
 <p align="center">
-  <a href="https://github.com/Ameer-Jamal/HiveMind"><img
+  <a href="https://github.com/Ameer-Jamal/RelayOps"><img
       width="270"
       src="./Assets/widgets/featured-1.svg"
+      alt="RelayOps"
+    /></a>
+  <a href="https://github.com/Ameer-Jamal/HiveMind"><img
+      width="270"
+      src="./Assets/widgets/featured-2.svg"
       alt="HiveMind"
     /></a>
   <a href="https://github.com/Ameer-Jamal/desk-follow"><img
       width="270"
-      src="./Assets/widgets/featured-2.svg"
-      alt="desk-follow"
-    /></a>
-  <a href="https://github.com/Ameer-Jamal/SSM-Bridge"><img
-      width="270"
       src="./Assets/widgets/featured-3.svg"
-      alt="SSM-Bridge"
+      alt="desk-follow"
     /></a>
 </p>
 
